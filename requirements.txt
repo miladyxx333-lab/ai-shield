@@ -1,0 +1,7 @@
+# AI-Shield: Sovereign Privacy Engine
+# All dependencies are free and open source
+
+numpy>=1.21.0
+scipy>=1.7.0
+Pillow>=9.0.0
+gradio>=4.0.0
